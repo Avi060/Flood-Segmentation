@@ -1,0 +1,11 @@
+scikit-learn
+pandas
+numpy
+ipykernel
+matplotlib
+Pillow
+rasterio
+earthengine-api
+scikit-image
+torch
+torch-geometric

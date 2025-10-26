@@ -1,0 +1,20 @@
+Pre-flood image bands: 3 ('VV', 'VH', 'angle')
+ Band 1 dtype=float32, shape=(512, 512)  
+ Band 2 dtype=float32, shape=(512, 512)
+ Band 3 dtype=float32, shape=(512, 512)
+
+Flood image bands: 2   ('VV', 'VH')
+ Band 1 dtype=float32, shape=(512, 512)
+ Band 2 dtype=float32, shape=(512, 512)
+
+
+
+folders = {
+    'S1Hand': 'dataset/S1Hand',
+    'LabelHand': 'dataset/LabelHand',
+    'S1preflood': 'dataset/S1preflood',
+    'S1Hand_preproc': 'dataset/S1Hand_preproc',
+    'S1preflood_preproc': 'dataset/S1preflood_preproc'
+}
+
+temporal vectors: [pre_flood_VV, pre_flood_VH, during_flood_VV, during_flood_VH, change_VV, change_VH]
